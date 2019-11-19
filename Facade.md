@@ -25,13 +25,13 @@ $scanned = Module::scan();
 Get the instance of a specific module.
 
 ```php
-$blog = Module::get('blog');
+$blog = Module::get('my-blog');
 ```
 
 In case the module is not found, `Nwidart\Modules\Exeptions\ModuleNotFoundException` will be thrown.
 
 ```php
-$blog = Module::findOrFail('blog');
+$blog = Module::findOrFail('my-blog');
 ```
 
 Get scanned paths.
@@ -55,7 +55,7 @@ Module::getByStatus(1);
 Check the specified module. If exists, it will return `true`, otherwise `false`.
 
 ```php
-$has = Module::has('blog');
+$has = Module::has('my-blog');
 ```
 
 Get all enabled modules.
@@ -103,19 +103,19 @@ $collection = Module::collections();
 Get the module path from the specified module.
 
 ```php
-$module_path = Module::getModulePath('blog');
+$module_path = Module::getModulePath('my-blog');
 ```
 
 Get the assets path from the specified module.
 
 ```php
-$asset_path = Module::assetPath('blog');
+$asset_path = Module::assetPath('my-blog');
 ```
 
 Get config value from this package.
 
 ```php
-Module::config('blog.name');
+Module::config('my-blog.name');
 ```
 
 Get used storage path.
@@ -135,7 +135,7 @@ Module::getUsed();
 Set the used module for the CLI session.
 
 ```php
-Module::setUsed('blog');
+Module::setUsed('my-blog');
 ```
 
 Get the modules' assets path.
@@ -147,19 +147,19 @@ Module::getAssetsPath();
 Get an asset URL from a specific module.
 
 ```php
-$url = Module::asset('blog:img/logo.img');
+$url = Module::asset('my-blog:img/logo.img');
 ```
 
 Install the specified module by the given module alias.
 
 ```php
-Module::install('blog');
+Module::install('my-blog');
 ```
 
 Update dependencies for the specified module.
 
 ```php
-Module::update('blog');
+Module::update('my-blog');
 ```
 
 Add a macro to the module repository.
@@ -179,5 +179,5 @@ Module::hello();
 Get all required modules of a module
 
 ```php
-$requirements = Module::getRequirements('blog');
+$requirements = Module::getRequirements('my-blog');
 ```
