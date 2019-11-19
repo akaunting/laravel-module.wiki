@@ -4,15 +4,15 @@ This package intends to make your Laravel app extensible via modules. A module i
 
 Creating a module is pretty simple. Run the following command:
 
-`php artisan module:make <alias>` like `php artisan module:make blog`
+`php artisan module:make <alias>` like `php artisan module:make my-blog`
 
 It is also possible to create multiple modules once.
 
-`php artisan module:make blog projects crm`
+`php artisan module:make my-blog projects crm`
 
 By default when you create a new module, the command will add some resources like a controller, seed class, service provider, etc. automatically. If you don't want these, you can add *--plain* flag, to generate a plain module.
 
-`php artisan module:make blog --plain`
+`php artisan module:make my-blog --plain`
 
 ### Alias
 
