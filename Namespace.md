@@ -3,19 +3,19 @@ When you create a new module, it also registers new namespace based on your alia
 ### Translation
 
 ```php
-trans('blog::group.name');
+trans('my-blog::group.name');
 ```
 
 ### View
 
 ```php
-view('blog::index')
+view('my-blog::index')
 
-view('blog::partials.sidebar')
+view('my-blog::partials.sidebar')
 ```
 
 ### Config
 
 ```php
-config('blog.name')
+config('my-blog.name')
 ```
