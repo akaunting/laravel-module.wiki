@@ -36,7 +36,7 @@ class Event extends ServiceProvider
 }
 ```
 
-The last thing to do is to add it to the module.json file:
+The last thing to do is to add it to your *module.json* file and clear cache:
 
 ```json
     ...
