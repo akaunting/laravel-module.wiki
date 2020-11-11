@@ -291,3 +291,11 @@ Generate the given test class for the specified module.
 ```bash
 php artisan module:make-test EloquentPostRepositoryTest my-blog
 ```
+
+### module:make-component
+
+Generate the given view component for the specified module.
+
+```bash
+php artisan module:make-component MyAlert my-blog
+```
